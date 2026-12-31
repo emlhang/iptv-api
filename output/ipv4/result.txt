@@ -1,13 +1,17 @@
 🕘️更新时间,#genre#
-2026-12-31 10:02:41,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+2027-01-01 01:36:22,http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 
 📺央视频道,#genre#
-CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+CCTV-3,http://218.104.239.114:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-4,http://173.208.234.146/live/cctv4.m3u8
 CCTV-4,http://173.208.212.130:8181/1080p/cctv4hd.m3u8
 CCTV-4,http://204.12.221.218:8181/3m1080p/cctv4.m3u8
 CCTV-4,http://sagrad.org:8181/3m1080p/cctv4hd.m3u8
-CCTV-4,http://173.208.234.146/live/cctv4.m3u8
+CCTV-4,http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+CCTV-4,http://116.52.173.24:1234/631780421
 CCTV-4,http://120.70.60.179:9901/tsfile/live/1012_1.m3u8
+CCTV-5,http://120.70.60.179:9901/tsfile/live/1013_1.m3u8
+CCTV-5,http://60.187.245.80:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://45.192.97.170:8880/play/265872.m3u8
 CCTV-7,http://173.208.234.146/live/cctv7.m3u8
 CCTV-7,http://173.208.212.130:8181/1080p/cctv7.m3u8
@@ -15,16 +19,24 @@ CCTV-8,http://104.152.209.49:8181/720p/cctv8k.m3u8
 CCTV-8,http://107.150.60.122/live/cctv8k.m3u8
 CCTV-8,http://173.208.234.146/live/cctv8.m3u8
 CCTV-10,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+CCTV-10,http://124.228.160.201:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-11,http://173.208.234.146/live/cctv11.m3u8
+CCTV-14,http://218.104.239.114:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,https://shcm-stream-cf1.stream.264788.xyz/cms001/ch00000090990000001258/index.m3u8
 CCTV-16,http://107.150.60.122/live/cctv164k.m3u8
 CCTV-17,https://live.264788.xyz/channel/cctv17
 CCTV-17,http://173.208.234.146/live/cctv17.m3u8
-CETV-1,http://173.208.212.130:8181/1080p/cetv1hd.m3u8
-CETV-1,http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
-CETV-1,http://sagrad.org:8181/3m1080p/cetv1hd.m3u8
+CCTV-17,http://36.110.54.118:866/hls/18/index.m3u8
 CETV-1,http://204.12.221.218:8181/3m1080p/cetv1hd.m3u8
+CETV-1,http://sagrad.org:8181/3m1080p/cetv1hd.m3u8
+CETV-1,http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
+CETV-1,http://173.208.212.130:8181/1080p/cetv1hd.m3u8
+CETV-1,http://116.52.173.24:1234/923287154
 CETV-1,https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+CETV-1,http://14.155.185.231:8888/rtp/239.77.0.200:5146
+CETV-2,http://116.52.173.24:1234/923287211
+CETV-4,http://116.52.173.24:1234/923287339
+CETV-4,http://124.64.223.62:8686/rtp/239.3.1.56:4120
 
 🌊港·澳·台,#genre#
 翡翠台,rtmp://223.76.215.33/live/xaingjiaoge-jade
@@ -42,10 +54,14 @@ CHC高清电影,rtsp://115.153.230.145/PLTV/88888888/224/3221226990/86128784.smi
 CHC高清电影,rtsp://115.153.222.112:554/PLTV/88888888/224/3221226990/86128784.smil
 淘剧场,http://114.254.33.111:18888/rtp/239.3.1.95:8001
 淘娱乐,http://114.254.33.111:18888/rtp/239.3.1.100:8001
+淘电影,http://1.203.174.137:8180/rtp/225.1.8.38:8002
+淘电影,http://123.112.181.227:4022/rtp/239.3.1.250:8001
 天映经典,http://jy.bhzz.today:2026/YY1/WMHS.php?id=95fbe855a1df5dc7&t=1259552355004903&line=0&token=xxx
+天映经典,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhuUkZWzL8zJ_UVuwu28scd0
 
 🎵音乐频道,#genre#
 风云音乐,https://live.264788.xyz/channel/fengyunyinyue
+风云音乐,http://1.56.158.55:4022/rtp/229.58.190.190:5000
 风云音乐,http://117.9.44.54:8188/rtp/225.1.2.176:5002
 音乐现场,http://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
 音乐现场,https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
